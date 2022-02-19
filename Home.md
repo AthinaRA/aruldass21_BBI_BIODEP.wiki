@@ -23,5 +23,5 @@ The study was funded by an award from the Wellcome Trust (grant number: 104025/Z
 CITATION : 
 Please cite data usage as - Athina Aruldass, Edward Bullmore. 2021. Research data supporting “Dysconnectivity of a brain functional network was associated with blood inflammatory markers in depression. (2021)” IDE-CAM Repository. https://portal.ide-cam.org.uk/collections
 
-Please cite code / script usage as - Athina Aruldass 2021. Research code supporting “Dysconnectivity of a brain functional network was associated with blood inflammatory markers in depression. (2021)”
+Please cite code / script usage as - Athina Aruldass 2021. Research code supporting “Dysconnectivity of a brain functional network was associated with blood inflammatory markers in depression. (2021)” https://github.com/AthinaRA/aruldass21_BBI_BIODEP.git
 
